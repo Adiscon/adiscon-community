@@ -1924,6 +1924,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szRuleSetEngineOption
 ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSizeDescription,"When oversized messages are received over Syslog TCP, this size limit defines when we have to split the message. 
 By default the maximum for TCP is set to 1024000 bytes (1MB). For Syslog UDP, the limit is 65536 Bytes due to the UDP Protocol limits.",
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,Enable random wait time delay when checking for new configurations,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,File,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,Folder,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,Manual hostname mappings,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,Add a row to create a mapping; select a row and press Delete to remove it. Manual mappings override DNS. Save and reload configuration or restart the service to apply.,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,Invalid mapping: use a valid hostname and numeric IPv4/IPv6 address. Hostnames must be unique; aliases sharing an IP must have identical property values (maximum 4096 rows).,
