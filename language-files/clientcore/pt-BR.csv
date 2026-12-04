@@ -1923,6 +1923,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szRuleSetEngineOption
 ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSizeDescription,"Quando mensagens superdimensionadas são recebidas por Syslog TCP, esse limite de tamanho define quando devemos dividir a mensagem. 
 Por padrão, o máximo para TCP é definido como 1.024.000 bytes (1 MB). Para Syslog UDP, o limite é 65536 bytes devido aos limites do protocolo UDP.",
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,Habilite o atraso aleatório do tempo de espera ao verificar novas configurações,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,Arquivo,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,Pasta,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,Mapeamentos manuais de nomes de host,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,Adicione uma linha; selecione-a e pressione Delete para excluir. Os mapeamentos têm prioridade sobre DNS. Salve e recarregue a configuração ou reinicie o serviço.,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,Mapeamento inválido: use um nome de host e endereço IPv4/IPv6 válidos. Nomes devem ser exclusivos; aliases do mesmo IP devem ter valores de propriedade iguais (máximo 4096 linhas).,

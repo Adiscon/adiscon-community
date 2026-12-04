@@ -1924,6 +1924,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szRuleSetEngineOption
 ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSizeDescription,"Kui üle Syslog TCP-ga võetakse vastu liiga suuri sõnumeid, määrab see suuruse piirang, millal peame sõnumi poolitama. 
 Vaikimisi on TCP maksimaalseks suuruseks seatud 1024000 baiti (1 MB). Syslog UDP puhul on UDP-protokolli piirangute tõttu limiit 65536 baiti.",
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,Lubage uute konfiguratsioonide kontrollimisel juhuslik ooteaja viivitus,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,Fail,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,Kaust,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,Käsitsi määratud hostinimed,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,Lisage rida; kustutamiseks valige rida ja vajutage Delete. Käsitsi määratud vasted asendavad DNS-i. Salvestage ja laadige seadistus uuesti või taaskäivitage teenus.,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,Vigane vaste: kasutage kehtivat hostinime ja IPv4/IPv6-aadressi. Hostinimed peavad olema kordumatud; sama IP aliastel peab olema sama atribuudi väärtus (kuni 4096 rida).,
