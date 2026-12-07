@@ -1924,6 +1924,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szRuleSetEngineOption
 ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSizeDescription,"Quando vengono ricevuti messaggi di grandi dimensioni su Syslog TCP, questo limite di dimensione definisce quando dobbiamo dividere il messaggio. 
 Per impostazione predefinita, il massimo per TCP è impostato su 1024000 byte (1 MB). Per Syslog UDP, il limite è 65536 byte a causa dei limiti del protocollo UDP.",
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,Abilita il ritardo del tempo di attesa casuale durante il controllo delle nuove configurazioni,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,File,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,Cartella,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,Mappature manuali dei nomi host,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,Aggiungete una riga; selezionatela e premete Canc per eliminarla. Le mappature prevalgono su DNS. Salvate e ricaricate la configurazione o riavviate il servizio.,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,Mappatura non valida: usate un nome host e un indirizzo IPv4/IPv6 validi. I nomi devono essere univoci; gli alias dello stesso IP devono avere lo stesso valore di proprietà (massimo 4096 righe).,

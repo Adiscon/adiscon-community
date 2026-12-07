@@ -1924,6 +1924,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szRuleSetEngineOption
 ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSizeDescription,"Lorsque des messages surdimensionnés sont reçus via Syslog TCP, cette limite de taille définit le moment où nous devons diviser le message. 
 Par défaut, le maximum pour TCP est défini sur 1 024 000 octets (1 Mo). Pour Syslog UDP, la limite est de 65 536 octets en raison des limites du protocole UDP.",
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,Activer un délai d'attente aléatoire lors de la vérification de nouvelles configurations,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,Fichier,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,Dossier,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,Correspondances manuelles des noms d’hôte,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,Ajoutez une ligne ; sélectionnez une ligne et appuyez sur Suppr pour la supprimer. Les correspondances priment sur DNS. Enregistrez et rechargez la configuration ou redémarrez le service.,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,Correspondance non valide : utilisez un nom d’hôte et une adresse IPv4/IPv6 valides. Les noms doivent être uniques ; les alias d’une même IP doivent avoir la même valeur de propriété (4096 lignes maximum).,

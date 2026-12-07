@@ -1929,6 +1929,8 @@ ClientCore/xml.languagefiles/General.Engine,Engine General,szSyslogMaxMessageSiz
 デフォルトではTCPの最大値は1024000バイト（1MB）に設定されています。 Syslog UDPの場合はUDPプロトコルの制限により、最大値は65536バイトになります。","JTC:When oversized messages are received over Syslog TCP, this size limit defines when we have to split the message. 
 By default the maximum for TCP is set to 1024000 bytes (1MB). For Syslog UDP, the limit is 65536 Bytes due to the UDP Protocol limits."
 ClientCore/xml.languagefiles/General.General,General General,bAutoReloadRandomDelay,新しい設定を確認する時にランダムな待ち時間遅延を有効にする,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFile,ファイル,
+ClientCore/xml.languagefiles/General.General,General General,btnBrowseFolder,フォルダー,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings,手動ホスト名マッピング,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.help,行を追加して登録します。行を選択して Delete キーで削除します。手動設定は DNS より優先されます。保存後、設定を再読み込みするかサービスを再起動してください。,
 ClientCore/xml.languagefiles/General.General,General General,manualhostmappings.invalid,有効なホスト名と IPv4/IPv6 アドレスを指定してください。ホスト名は重複できません。同じ IP の別名には同じプロパティ値が必要です（最大4096行）。,
